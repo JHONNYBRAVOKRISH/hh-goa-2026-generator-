@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1728, initial-scale=1.0">
+  <title>HH Goa 2026 — ID Card Generator & Photo Frame</title>
+  <meta name="description" content="The identity layer for HH Goa 2026. Turn your name and stack into a verifiable builder class. Generate your frame, claim your spot, and join the network.">
+  
+  <!-- Typography: Plus Jakarta Sans & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+
+  <!-- PAGE WRAPPER (1728px Desktop Fixed Layout) -->
+  <div class="page-container">
+
+    <!-- 1. FLOATING NAVIGATION -->
+    <header class="floating-nav-wrapper">
+      <nav class="floating-nav" id="mainNav">
+        <div class="nav-left">
+          <div class="nav-badge">
+            <!-- Minimal Palm Tree Icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22v-9"/>
+              <path d="M12 13c-2-3-6-3-9 0 3-4 7-4 9 0z"/>
+              <path d="M12 13c2-3 6-3 9 0-3-4-7-4-9 0z"/>
+              <path d="M12 10c-3-2-4-6-1-9 0 4 2 7 1 9z"/>
+              <path d="M12 10c3-2 4-6 1-9 0 4-2 7-1 9z"/>
+            </svg>
+          </div>
+          <div class="nav-links">
+            <a href="#manifesto" class="nav-link">Manifesto</a>
+            <a href="#generator" class="nav-link">The Generator</a>
+            <a href="#gallery" class="nav-link">Wall of Fame</a>
+          </div>
+        </div>
+        <div class="nav-right">
+          <button class="btn-theme-toggle" id="themeToggleBtn" title="Toggle Theme">
+            <span id="themeToggleIcon">🌙</span>
+          </button>
+          <button class="btn-confirm-nav" id="btnConfirmNav">Confirm Participation</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-content">
+        <div class="hero-tag">HH GOA 2026 • HACKER HOUSE IDENTITY</div>
+        <h1 class="hero-headline">The identity layer for<br>HH Goa 2026.</h1>
+        <p class="hero-subheading">
+          Turn your name and stack into a verifiable builder class. Generate your frame, claim your spot on the ladder, and join the network.
+        </p>
+        <div class="hero-actions">
+          <a href="#generator" class="btn-hero-launch">Launch Generator</a>
+        </div>
+        
+        <!-- ENLARGED APPLE HELLO ANIMATED SVG EFFECT (640px Width) -->
+        <div class="apple-hello-container" id="appleHelloContainer">
+          <svg class="apple-hello-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 200" fill="none" stroke="currentColor" stroke-width="14.8883" stroke-linecap="round">
+            <title>hello</title>
+            <path class="hello-path path-1" d="M8.69214 166.553C36.2393 151.239 61.3409 131.548 89.8191 98.0295C109.203 75.1488 119.625 49.0228 120.122 31.0026C120.37 17.6036 113.836 7.43883 101.759 7.43883C88.3598 7.43883 79.9231 17.6036 74.7122 40.9363C69.005 66.5793 64.7866 96.0036 54.1166 190.356" />
+            <path class="hello-path path-2" d="M55.1624 181.135C60.6251 133.114 81.4118 98.0479 107.963 98.0479C123.844 98.0479 133.937 110.703 131.071 128.817C129.457 139.487 127.587 150.405 125.408 163.06C122.869 178.941 130.128 191.348 152.122 191.348C184.197 191.348 219.189 173.523 237.097 145.915C243.198 136.509 245.68 128.073 245.928 119.884C246.176 104.996 237.739 93.8296 222.851 93.8296C203.992 93.8296 189.6 115.17 189.6 142.465C189.6 171.745 205.481 192.341 239.208 192.341C285.066 192.341 335.86 137.292 359.199 75.8585C365.788 58.513 368.26 42.4065 368.26 31.1512C368.26 17.8057 364.042 7.55823 352.131 7.55823C340.469 7.55823 332.777 16.6141 325.829 30.9129C317.688 47.4967 311.667 71.4162 309.203 98.4549C303 166.301 316.896 191.348 349.936 191.348C390 191.348 434.542 135.534 457.286 75.6686C463.803 58.513 466.275 42.4065 466.275 31.1512C466.275 17.8057 462.057 7.55823 450.146 7.55823C438.484 7.55823 430.792 16.6141 423.844 30.9129C415.703 47.4967 409.682 71.4162 407.218 98.4549C401.015 166.301 414.911 191.348 444.416 191.348C473.874 191.348 489.877 165.67 499.471 138.402C508.955 111.447 520.618 94.8221 544.935 94.8221C565.035 94.8221 580.916 109.71 580.916 137.75C580.916 168.768 560.792 192.093 535.362 192.341C512.984 192.589 498.285 174.475 499.774 147.179C501.511 116.907 519.873 94.8221 543.943 94.8221C557.839 94.8221 569.51 100.999 578.682 107.725C603.549 125.866 622.709 114.656 630.047 96.7186" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE GENERATOR INTERFACE (CORE APP - ENLARGED 1540PX CONTAINER) -->
+    <section class="generator-section" id="generator">
+      <div class="section-label">01 / THE BUILDER FRAME GENERATOR</div>
+      
+      <div class="generator-container">
+        <!-- TOP GRADIENT GLOW BAR -->
+        <div class="top-gradient-glow"></div>
+
+        <!-- LEFT COLUMN: INPUT FORM & PHOTO DROPZONE -->
+        <div class="generator-left">
+          <h2 class="form-title">Enter your details</h2>
+          <p class="form-desc">Provide your information to render your HH Goa 2026 badge frame and claim your builder class.</p>
+
+          <form id="badgeForm" onsubmit="return false;">
+            <!-- NAME INPUT -->
+            <div class="input-group">
+              <label for="userName">Enter your Name</label>
+              <input type="text" id="userName" placeholder="e.g. Satoshi Nakamoto" value="Satoshi Nakamoto" required>
+            </div>
+
+            <!-- SOCIAL LINKS (TWITTER & INSTAGRAM) -->
+            <div class="social-links-row">
+              <div class="social-input-group">
+                <label class="social-label">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                  Twitter
+                </label>
+                <div class="social-input-wrapper">
+                  <span class="social-prefix">@</span>
+                  <input type="text" id="twitterHandle" placeholder="satoshi" value="satoshi">
+                </div>
+              </div>
+
+              <div class="social-input-group">
+                <label class="social-label">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                  Instagram
+                </label>
+                <div class="social-input-wrapper">
+                  <span class="social-prefix">@</span>
+                  <input type="text" id="instaHandle" placeholder="satoshi" value="satoshi">
+                </div>
+              </div>
+            </div>
+
+            <!-- AI STACK SELECTOR (ENLARGED PILLS & GLOW) -->
+            <div class="stack-selector-container">
+              <div class="stack-header">
+                <div class="stack-line"></div>
+                <h3 class="stack-title">AI Stack</h3>
+                <div class="stack-line"></div>
+                <div class="stack-counter-pill" id="stackCounter">3/3</div>
+              </div>
+
+              <div class="ai-stack-pills" id="aiStackPills">
+                <button type="button" class="ai-pill" data-stack="PyTorch">PyTorch</button>
+                <button type="button" class="ai-pill" data-stack="TensorFlow">TensorFlow</button>
+                <button type="button" class="ai-pill active" data-stack="OpenAI">OpenAI</button>
+                <button type="button" class="ai-pill active" data-stack="LangChain">LangChain</button>
+                <button type="button" class="ai-pill" data-stack="LlamaIndex">LlamaIndex</button>
+                <button type="button" class="ai-pill" data-stack="HuggingFace">HuggingFace</button>
+                <button type="button" class="ai-pill active" data-stack="CUDA">CUDA</button>
+                <button type="button" class="ai-pill" data-stack="VectorDB">VectorDB</button>
+                <button type="button" class="ai-pill" data-stack="FastAPI">FastAPI</button>
+                <button type="button" class="ai-pill" data-stack="Pandas">Pandas</button>
+              </div>
+
+              <div class="input-group mt-3">
+                <label for="userStack">Custom Stack</label>
+                <input type="text" id="userStack" placeholder="e.g. OpenAI • LangChain • CUDA" value="OpenAI • LangChain • CUDA">
+              </div>
+            </div>
+
+            <!-- PHOTO DROPZONE -->
+            <div class="input-group">
+              <label>Upload Photo</label>
+              <div class="upload-dropzone" id="dropzone">
+                <input type="file" id="photoInput" accept="image/*" class="file-input">
+                <div class="dropzone-content" id="dropzoneContent">
+                  <div class="upload-icon-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                      <polyline points="17 8 12 3 7 8"/>
+                      <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                  </div>
+                  <span class="upload-text">Drag & drop your portrait, or <strong class="browse-link">browse file</strong></span>
+                  <span class="upload-subtext">Auto-centers & auto-crops into circle • Max 10MB</span>
+                </div>
+                <div class="image-preview-badge hidden" id="previewBadge">
+                  <img id="thumbImg" src="" alt="Thumbnail">
+                  <span class="thumb-name" id="thumbName">photo.png</span>
+                  <button type="button" class="btn-remove-photo" id="btnRemovePhoto">✕</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- ASSIGNED BUILDER CLASS -->
+            <div class="class-preview-box">
+              <span class="class-label">ASSIGNED BUILDER CLASS</span>
+              <div class="class-assigned-val" id="assignedClassDisplay">
+                <span class="class-icon" id="classIcon">⚡</span>
+                <span class="class-title" id="classTitle">AI Alchemist</span>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- RIGHT COLUMN: OUTPUT CANVAS (ENLARGED 600px CANVAS PREVIEW) -->
+        <div class="generator-right">
+          <div class="canvas-preview-wrapper">
+            <canvas id="idCardCanvas" width="1080" height="1080"></canvas>
+            <div class="canvas-loading-overlay hidden" id="canvasLoader">
+              <div class="spinner"></div>
+              <span>Generating Badge...</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BUTTONS BELOW THE CARD -->
+      <div class="generator-actions">
+        <button class="btn-download" id="btnDownload">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          1-Click Download
+        </button>
+
+        <button class="btn-share-x" id="btnShareX">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+          Share to X
+        </button>
+      </div>
+    </section>
+
+    <!-- WALL OF FAME -->
+    <section class="gallery-section" id="gallery">
+      <div class="section-label">02 / RECENT NETWORK PARTICIPANTS</div>
+      <h2 class="gallery-title">Verified HH Goa Builders</h2>
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Dynamically populated from backend SQLite database -->
+      </div>
+    </section>
+
+    <!-- 4. CENTERED MANIFESTO (EDITORIAL BREAK) -->
+    <section class="manifesto-section" id="manifesto">
+      <!-- Floating pale photographic background elements -->
+      <div class="floating-photo float-left">
+        <div class="photo-card-inner">
+          <span class="photo-tag">GOA • 2026</span>
+        </div>
+      </div>
+      <div class="floating-photo float-right">
+        <div class="photo-card-inner alt">
+          <span class="photo-tag">NETWORK • PROOF</span>
+        </div>
+      </div>
+
+      <div class="manifesto-content">
+        <p class="manifesto-text">
+          "Great builders don't just write code; they build ecosystems. Your HH Goa ID is more than a frame—it is your cryptographic proof of participation in the defining hackathon of 2026."
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. DARK FOOTER -->
+    <footer class="dark-footer">
+      <div class="footer-center">
+        <!-- Large 170px Circular Outline Logo -->
+        <div class="footer-logo-circle">
+          <svg width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22v-9"/>
+            <path d="M12 13c-2-3-6-3-9 0 3-4 7-4 9 0z"/>
+            <path d="M12 13c2-3 6-3 9 0-3-4-7-4-9 0z"/>
+            <path d="M12 10c-3-2-4-6-1-9 0 4 2 7 1 9z"/>
+            <path d="M12 10c3-2 4-6 1-9 0 4-2 7-1 9z"/>
+          </svg>
+        </div>
+        
+        <div class="footer-slogan">See you in Goa.</div>
+      </div>
+
+      <div class="footer-bottom-links">
+        <span class="footer-copy">© 2026 HH Goa Hacker House. All rights reserved.</span>
+        <div class="footer-nav-items">
+          <a href="#" onclick="return false;">Rules</a>
+          <a href="#" onclick="return false;">Privacy</a>
+          <a href="https://x.com" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="https://github.com" target="_blank" rel="noopener">Github</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

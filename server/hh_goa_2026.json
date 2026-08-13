@@ -1,0 +1,244 @@
+{
+  "builder_classes": [
+    {
+      "id": 1,
+      "title": "Code Wizard",
+      "description": "Master of elegant abstractions & clean algorithms",
+      "icon": "🧙‍♂️",
+      "badge_color": "#FF007F"
+    },
+    {
+      "id": 2,
+      "title": "Pixel Pusher",
+      "description": "Sculptor of hyper-polished UI & fluid micro-interactions",
+      "icon": "🎨",
+      "badge_color": "#F6D040"
+    },
+    {
+      "id": 3,
+      "title": "Data Paladin",
+      "description": "Guardian of low-latency streams & relational truths",
+      "icon": "🛡️",
+      "badge_color": "#116839"
+    },
+    {
+      "id": 4,
+      "title": "AI Alchemist",
+      "description": "Transmuter of raw neural weights into autonomous agents",
+      "icon": "⚡",
+      "badge_color": "#FF007F"
+    },
+    {
+      "id": 5,
+      "title": "Kernel Architect",
+      "description": "Weaver of bare-metal performance & zero-copy IO",
+      "icon": "⚙️",
+      "badge_color": "#171717"
+    },
+    {
+      "id": 6,
+      "title": "Web3 Nomad",
+      "description": "Voyager of decentralized consensus & cryptographic proofs",
+      "icon": "🌐",
+      "badge_color": "#116839"
+    },
+    {
+      "id": 7,
+      "title": "Fullstack Berserker",
+      "description": "Destroyer of tech debt from DOM to DB",
+      "icon": "⚔️",
+      "badge_color": "#FF007F"
+    },
+    {
+      "id": 8,
+      "title": "Prompt Sorcerer",
+      "description": "Commander of multimodal models & generative magic",
+      "icon": "🔮",
+      "badge_color": "#F6D040"
+    }
+  ],
+  "badges": [
+    {
+      "id": 1,
+      "user_name": "Alex Rivera",
+      "tech_stack": "React • Node.js • Rust",
+      "builder_class_id": 1,
+      "created_at": "2026-08-12T20:08:16.429Z"
+    },
+    {
+      "id": 2,
+      "user_name": "Maya Patel",
+      "tech_stack": "Python • PyTorch • Next.js",
+      "builder_class_id": 4,
+      "created_at": "2026-08-12T20:08:16.430Z"
+    },
+    {
+      "id": 3,
+      "user_name": "David Chen",
+      "tech_stack": "PostgreSQL • Go • Kafka",
+      "builder_class_id": 3,
+      "created_at": "2026-08-12T20:08:16.430Z"
+    },
+    {
+      "id": 4,
+      "user_name": "Sarah Jenkins",
+      "tech_stack": "Three.js • WebGL • Tailwind",
+      "builder_class_id": 2,
+      "created_at": "2026-08-12T20:08:16.430Z"
+    },
+    {
+      "id": 5,
+      "user_name": "Satoshi Nakamoto",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 5,
+      "created_at": "2026-08-12T20:43:44.541Z"
+    },
+    {
+      "id": 6,
+      "user_name": "Satoshi Nakamoto",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 7,
+      "created_at": "2026-08-12T20:43:50.289Z"
+    },
+    {
+      "id": 7,
+      "user_name": "Satoshi Nakamoto",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 8,
+      "created_at": "2026-08-12T20:44:36.881Z"
+    },
+    {
+      "id": 8,
+      "user_name": "Satoshi Nakamoto",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 5,
+      "created_at": "2026-08-12T20:47:13.123Z"
+    },
+    {
+      "id": 9,
+      "user_name": "krish gulati",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 3,
+      "created_at": "2026-08-12T20:48:05.785Z"
+    },
+    {
+      "id": 10,
+      "user_name": "Satoshi Nakamoto",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 1,
+      "created_at": "2026-08-12T20:49:22.740Z"
+    },
+    {
+      "id": 11,
+      "user_name": "krithath sharan",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 4,
+      "created_at": "2026-08-12T21:44:35.500Z"
+    },
+    {
+      "id": 12,
+      "user_name": "krithath sharan",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 5,
+      "created_at": "2026-08-12T21:47:42.273Z"
+    },
+    {
+      "id": 13,
+      "user_name": "krish gulati",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 5,
+      "created_at": "2026-08-13T11:38:27.002Z"
+    },
+    {
+      "id": 14,
+      "user_name": "krisg gulati",
+      "tech_stack": "OpenAI • LangChain • CUDA",
+      "builder_class_id": 7,
+      "created_at": "2026-08-13T11:44:25.194Z"
+    },
+    {
+      "id": 15,
+      "user_name": "krish gulati",
+      "tech_stack": "PyTorch • TensorFlow • HuggingFace",
+      "builder_class_id": 2,
+      "created_at": "2026-08-13T11:47:10.470Z"
+    },
+    {
+      "id": 16,
+      "user_name": "krish gulati",
+      "tech_stack": "LangChain • LlamaIndex • Pandas",
+      "builder_class_id": 6,
+      "created_at": "2026-08-13T11:49:56.673Z"
+    },
+    {
+      "id": 17,
+      "user_name": "tony stark",
+      "tech_stack": "TensorFlow • CUDA • VectorDB",
+      "builder_class_id": 7,
+      "created_at": "2026-08-13T11:52:44.539Z"
+    },
+    {
+      "id": 18,
+      "user_name": "krish guklasti",
+      "tech_stack": "VectorDB • FastAPI • Pandas",
+      "builder_class_id": 1,
+      "created_at": "2026-08-13T12:12:25.874Z"
+    },
+    {
+      "id": 19,
+      "user_name": "krish Gulati",
+      "tech_stack": "VectorDB • FastAPI • Pandas",
+      "builder_class_id": 3,
+      "created_at": "2026-08-13T12:12:26.957Z"
+    },
+    {
+      "id": 20,
+      "user_name": "krish Gulati",
+      "tech_stack": "VectorDB • FastAPI • Pandas",
+      "builder_class_id": 4,
+      "created_at": "2026-08-13T12:22:11.778Z"
+    },
+    {
+      "id": 21,
+      "user_name": "krish Gulati",
+      "tech_stack": "VectorDB • FastAPI",
+      "builder_class_id": 3,
+      "created_at": "2026-08-13T12:22:12.269Z"
+    },
+    {
+      "id": 22,
+      "user_name": "krish Gulati",
+      "tech_stack": "VectorDB • FastAPI • LlamaIndex",
+      "builder_class_id": 3,
+      "created_at": "2026-08-13T12:22:12.619Z"
+    },
+    {
+      "id": 23,
+      "user_name": "krish Gulati",
+      "tech_stack": "VectorDB • LlamaIndex",
+      "builder_class_id": 2,
+      "created_at": "2026-08-13T12:22:15.627Z"
+    },
+    {
+      "id": 24,
+      "user_name": "krish Gulati",
+      "tech_stack": "VectorDB • LlamaIndex • LangChain",
+      "builder_class_id": 5,
+      "created_at": "2026-08-13T12:22:16.234Z"
+    },
+    {
+      "id": 25,
+      "user_name": "krish Gulati",
+      "tech_stack": "LlamaIndex • LangChain",
+      "builder_class_id": 3,
+      "created_at": "2026-08-13T12:22:20.209Z"
+    },
+    {
+      "id": 26,
+      "user_name": "krish Gulati",
+      "tech_stack": "LlamaIndex • LangChain • Pandas",
+      "builder_class_id": 8,
+      "created_at": "2026-08-13T12:22:20.872Z"
+    }
+  ]
+}
