@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --page-bg: #F5F3EF;
+  --panel-bg: #EFEEE9;
+  --soft-card: #E8E7E2;
+  --text: #191919;
+  --muted: #8B877F;
+  --line: #D6D3CB;
+  --black: #171717;
+  --white-soft: #FAF9F6;
+
+  /* HH Goa Brand Accents */
+  --hh-green: #116839;
+  --hh-magenta: #FF007F;
+  --hh-yellow: #F6D040;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1728px;
+  margin: 0 auto;
+  position: relative;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  items-center: center;
+}
